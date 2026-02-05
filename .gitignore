@@ -26,4 +26,5 @@ out/
 
 # Project specific
 uploads/
-temp/
+temp/node_modules/ 
+.env 
